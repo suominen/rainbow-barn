@@ -1,0 +1,27 @@
+# Pairs never offered, one colour-animal per line.
+# Idioms.
+black-sheep
+white-elephant
+# Vulgar slang.
+blue-falcon
+# Pairs that could read as a remark about people.
+black-cow
+black-dog
+black-donkey
+black-mule
+black-piglet
+brown-cow
+brown-dog
+brown-donkey
+brown-mule
+brown-piglet
+white-cow
+white-dog
+white-donkey
+white-mule
+white-piglet
+yellow-cow
+yellow-dog
+yellow-donkey
+yellow-mule
+yellow-piglet

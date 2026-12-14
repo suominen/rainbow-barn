@@ -12,6 +12,10 @@ requires-python = ">=3.11"
 dependencies = ["dnspython>=2.4"]
 dynamic = ["version"]
 
+[project.urls]
+Homepage = "https://github.com/suominen/rainbow-barn"
+Issues = "https://github.com/suominen/rainbow-barn/issues"
+
 [project.optional-dependencies]
 test = ["pytest"]
 

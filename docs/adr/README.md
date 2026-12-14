@@ -8,3 +8,5 @@ one.
 
 - [ADR-0001](0001-dns-existence-check.md) — Decide name availability
   with our own DNS queries over the search list
+- [ADR-0002](0002-pypi-trusted-publishing.md) — Publish releases to
+  PyPI from GitHub Actions with Trusted Publishing

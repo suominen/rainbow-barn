@@ -41,8 +41,7 @@ Each name is looked up in every domain of the resolver search list
 exists in any of them, whatever record types it has; the first match
 is reported. A CNAME is reported under its own name, not its target.
 A lookup that fails (timeout, SERVFAIL) stops the run with an error;
-it is never read as "free". The reasoning is in
-[ADR-0001](docs/adr/0001-dns-existence-check.md).
+it is never read as "free".
 
 Things the check cannot see:
 
@@ -65,32 +64,23 @@ lowercase word per line; `#` starts a comment line.
 - `denied-pairs.txt` — `colour-animal` pairs that are never offered,
   such as `black-sheep`.
 
-Rules for adding a word:
+## Installing
 
-- A single word of the letters `a` to `z`.
-- No vulgar or slur sense, and no such word inside it (`cockatoo`).
-  Mild everyday uses (`cow`, `mule`, `chicken`) are acceptable.
-- Easy to spell after hearing it once.
-- Not also the name of a product or vendor in IT or computing,
-  where a hostname would mislead (`azure`, `python`). Brand names
-  from other fields (`jaguar`, `puma`) are fine.
-
-A pair that turns out to carry a meaning of its own goes into
-`denied-pairs.txt`. Real species names (`brown-bear`, `red-fox`) are
-fine.
-
-## Installing and testing
-
-The only runtime dependency is
-[dnspython](https://www.dnspython.org/) (`python3-dnspython` on
-Debian).
+Install the `rainbow-barn` command from
+[PyPI](https://pypi.org/project/rainbow-barn/) with
+[pipx](https://pipx.pypa.io/):
 
 ```
-pipx install .                  # installs the rainbow-barn command
-PYTHONPATH=src python3 -m rainbow_barn    # or run from the checkout
-python3 -m pytest               # run the tests
+pipx install rainbow-barn
 ```
 
-## License
+Python 3.11 or later is required. The only runtime dependency is
+[dnspython](https://www.dnspython.org/), which pipx installs into
+the command's own virtual environment.
 
-MIT; see [LICENSE](LICENSE).
+To upgrade to the latest release, or to remove the command:
+
+```
+pipx upgrade rainbow-barn
+pipx uninstall rainbow-barn
+```
